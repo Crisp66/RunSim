@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RunSim 跑步模拟器</string>
+
+    <string name="start">开始</string>
+    <string name="stop">停止</string>
+    <string name="pause">暂停</string>
+    <string name="resume">继续</string>
+    <string name="add_waypoint">添加途经点</string>
+    <string name="delete">删除</string>
+    <string name="clear_all">清空</string>
+
+    <string name="pace">配速</string>
+    <string name="pace_hint">秒/公里</string>
+    <string name="cadence">步频</string>
+    <string name="cadence_hint">步/分钟</string>
+    <string name="stride_length">步长</string>
+    <string name="stride_length_hint">米</string>
+
+    <string name="waypoint_label">点列表</string>
+    <string name="waypoint_start">起点</string>
+    <string name="waypoint_mid">途经点%d</string>
+    <string name="waypoint_end">终点</string>
+
+    <string name="total_distance">总距离: %.2f 公里</string>
+    <string name="eta">预计用时: %s</string>
+    <string name="current_pace">配速: %s /公里</string>
+    <string name="current_cadence">步频: %d 步/分钟</string>
+
+    <string name="lat_lng_format">%.6f, %.6f</string>
+    <string name="time_format_hms">%02d:%02d:%02d</string>
+    <string name="time_format_ms">%02d:%02d</string>
+
+    <string name="map_not_ready">地图加载中...</string>
+    <string name="permission_needed">需要定位权限</string>
+    <string name="need_gps">请开启 GPS</string>
+    <string name="simulation_running">模拟运行中</string>
+    <string name="simulation_stopped">模拟已停止</string>
+</resources>
